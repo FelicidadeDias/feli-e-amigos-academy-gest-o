@@ -1,1 +1,25 @@
-{"name":"Feli e Amigos Academy - Gestão","short_name":"Feli Academy","start_url":"./","display":"standalone","background_color":"#f2f6fa","theme_color":"#071523","description":"Gestão académica e financeira offline da Feli e Amigos Academy","icons":[]}
+{
+  "name": "Feli e Amigos Academy - Gestão",
+  "short_name": "Feli Academy",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f2f6fa",
+  "theme_color": "#071523",
+  "description": "Gestão académica e financeira offline da Feli e Amigos Academy",
+  "icons": [
+    {
+      "src": "./icon-academy.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-academy.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
