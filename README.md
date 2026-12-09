@@ -11,10 +11,11 @@ Aplicação web progressiva (PWA), responsiva e com funcionamento offline.
 ## Funcionalidades
 - Cadastro permanente de alunos e arquivo/reactivação sem apagar histórico.
 - Cadastro e arquivo de cursos.
-- Matrículas.
+- Matrículas com turmas e horários pré-carregados.
+- Pagamentos por selecção de turma/horário e lista dos alunos inscritos nessa turma.
 - Registo de pagamentos parciais e recibo imprimível.
 - Despesas.
-- Painel financeiro e relatório mensal.
+- Painel financeiro e relatório mensal, com saldo inicial, lucro líquido, saldo final transitável e património líquido estimado. O fecho do mês transporta o saldo para o mês seguinte.
 - Exportação CSV e cópia de segurança/restauro JSON.
 - Base de dados local IndexedDB e cache offline.
 
