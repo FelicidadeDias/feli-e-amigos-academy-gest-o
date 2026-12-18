@@ -1,29 +1,62 @@
-# Feli e Amigos Academy — Gestão
+# Feli e Amigos — Portal de Gestão
 
-Aplicação web progressiva (PWA), responsiva e com funcionamento offline.
+Portal com dois sistemas independentes, publicados no mesmo endereço e separados por dois botões na página inicial.
 
-## Activar no GitHub Pages
+## Aceder aos projectos
+
+- **Feli e Amigos Academy — Centro Físico:** `academy.html`
+- **Centro Fely e Amigos — Aulas ao Domicílio:** `aulas-domicilio.html`
+
+Página inicial: https://felicidadedias.github.io/feli-e-amigos-academy-gest-o/
+
+## Projecto 1 — Centro Físico
+
+Mantém o sistema de gestão académica e financeira já existente:
+- Alunos, cursos e matrículas.
+- Pagamentos e recibos.
+- Despesas.
+- Relatórios financeiros, saldos e fecho mensal.
+- Cópia de segurança e restauro JSON.
+
+## Projecto 2 — Aulas ao Domicílio
+
+Sistema autónomo com:
+- Cadastro de alunos e encarregados, contactos, idade e localização.
+- Cadastro de professores e especialidades. O responsável é criado como professor inicial.
+- Pagamentos e pacotes semanais/mensais.
+- Registo de aulas, conteúdos, faltas, cancelamentos e reagendamentos.
+- Controlo de deslocações, taxa cobrada e custo real.
+- Relatórios de assiduidade, desempenho e recebimentos.
+- Exportação CSV e cópia de segurança/restauro JSON.
+
+### Preços de referência — Aulas ao Domicílio
+
+- Leitura e escrita: 2.000 Kz por aula (4–17 anos); 2.500 Kz (18+).
+- Matemática: 2.500 Kz por aula.
+- Acompanhamento escolar: 2.000 Kz (até 14 anos); 2.500 Kz (15+).
+- Transporte por aula: 1.000 Kz nas zonas próximas da Estalagem/Moagem; 1.500 Kz nas restantes zonas da área de cobertura.
+- Duração de referência: 60 minutos.
+- Pacotes: 2, 3 ou 5 aulas por semana; o mensal considera quatro semanas.
+
+## Separação dos dados
+
+Os módulos utilizam bases de dados IndexedDB distintas:
+- Centro Físico: `feliAcademyDB`.
+- Aulas ao Domicílio: `felyDomicilioDB`.
+
+Os registos de alunos, professores, pagamentos, aulas, deslocações e relatórios não são partilhados entre módulos.
+
+## Publicação no GitHub Pages
+
 1. Abra **Settings → Pages**.
 2. Em **Build and deployment**, seleccione **Deploy from a branch**.
-3. Escolha a branch **main** e a pasta **/(root)**; guarde.
-4. Aguarde a publicação. O endereço esperado é: https://felicidadedias.github.io/feli-e-amigos-academy-gest-o/
+3. Escolha a branch **main** e a pasta **/(root)**.
+4. Guarde e aguarde a publicação.
 
-## Funcionalidades
-- Cadastro permanente de alunos e arquivo/reactivação sem apagar histórico.
-- Cadastro e arquivo de cursos.
-- Matrículas com turmas e horários pré-carregados.
-- Pagamentos por selecção de turma/horário e lista dos alunos inscritos nessa turma.
-- Registo de pagamentos parciais e recibo imprimível.
-- Despesas.
-- Painel financeiro e relatório mensal, com saldo inicial, lucro líquido, saldo final transitável e património líquido estimado. O fecho do mês transporta o saldo para o mês seguinte.
-- Exportação CSV e cópia de segurança/restauro JSON.
-- Base de dados local IndexedDB e cache offline.
+## Limites importantes
 
-## Limites importantes desta versão
 - Os dados ficam no navegador e dispositivo em que são registados.
-- Dois telemóveis não sincronizam automaticamente. Use cópias JSON para transferir dados manualmente.
-- Ainda não há contas individuais, autenticação real ou permissões de administrador/secretária.
-- O relatório de saldo por aluno é indicativo, baseado na propina mensal e pagamentos associados; não substitui reconciliação contabilística.
-- Faça backups frequentes. Limpar os dados do navegador pode apagar os dados locais.
-
-Não introduza dados pessoais reais de alunos antes de definir uma política de acesso, cópia de segurança e protecção dos dispositivos.
+- Não existe sincronização automática entre telemóveis.
+- As cópias JSON permitem transferir dados manualmente entre dispositivos.
+- Ainda não há autenticação, perfis individuais ou permissões de administrador/secretária.
+- Faça backups regulares e proteja o acesso ao dispositivo. Evite guardar dados sensíveis desnecessários de menores.
