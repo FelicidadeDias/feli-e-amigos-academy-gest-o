@@ -1,13 +1,13 @@
 {
-  "name": "Feli e Amigos Academy - Gestão",
-  "short_name": "Feli Academy",
+  "name": "Feli e Amigos — Portal de Gestão",
+  "short_name": "Feli Gestão",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "any",
   "background_color": "#f2f6fa",
   "theme_color": "#071523",
-  "description": "Gestão académica e financeira offline da Feli e Amigos Academy",
+  "description": "Portal com gestão separada do Centro Físico e das Aulas ao Domicílio",
   "icons": [
     {
       "src": "./icon-academy.svg",
