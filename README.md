@@ -36,6 +36,7 @@ Sistema autónomo com:
 - Acompanhamento escolar: 2.000 Kz (até 14 anos); 2.500 Kz (15+).
 - Transporte por aula: 1.000 Kz nas zonas próximas da Estalagem/Moagem; 1.500 Kz nas restantes zonas da área de cobertura.
 - Duração de referência: 60 minutos.
+- Remuneração do professor: 50% do total efectivamente recebido em cada dia, incluindo o valor das aulas e do táxi/transporte; os restantes 50% pertencem ao Centro. O apuramento é feito por data de recebimento e por professor.
 - Pacotes: 2, 3 ou 5 aulas por semana; o mensal considera quatro semanas.
 
 ## Separação dos dados
